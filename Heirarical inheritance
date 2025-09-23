@@ -1,0 +1,19 @@
+class emp():
+    def __init__(self,name,age,salary):
+        self.name = name
+        self.age = age
+        self.salary = salary
+class childemp(emp):
+    def __init__(self,name,age,salary):
+        self.name = name
+        self.age = age
+        self.salary = salary
+class childemp1(emp):
+    def __init__(self,name,age,salary):
+        self.name = name
+        self.age = age
+        self.salary = salary
+emp1 = emp("kavya",19,50000)
+emp2 = emp("navya",20,60000)
+print(emp1.name,emp1.age,emp1.salary)
+print(emp2.name,emp2.age,emp2.salary)
