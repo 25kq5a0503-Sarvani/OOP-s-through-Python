@@ -4,12 +4,12 @@ from time  import strftime
 root = Tk()
 root.title('Clock')
 def time():
-  string = strftime('%H:%M:%S %p')
+  string = strftime('%d-%m-%y \n  %H:%M:%S %p')
   lbl.config(text=string)
-  lbl.after(1, time)
-lbl = Label(root, font=('ALGERIAN', 20, 'bold'),
-      background='sky blue',
-      foreground='red')
-lbl.pack(anchor='center')
+  lbl.after(10, time)
+lbl = Label(root, font=('aRIAL', 20, 'bold'),
+      background='red',
+      foreground='black')
+lbl.pack(anchor='n')
 time()
 mainloop()
